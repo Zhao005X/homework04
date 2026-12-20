@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"homework04_1\startup_stm32f103xb.o"
+"homework04_1\main.o"
+"homework04_1\gpio.o"
+"homework04_1\i2c.o"
+"homework04_1\usart.o"
+"homework04_1\stm32f1xx_it.o"
+"homework04_1\stm32f1xx_hal_msp.o"
+"homework04_1\stm32f1xx_hal_gpio_ex.o"
+"homework04_1\stm32f1xx_hal_i2c.o"
+"homework04_1\stm32f1xx_hal.o"
+"homework04_1\stm32f1xx_hal_rcc.o"
+"homework04_1\stm32f1xx_hal_rcc_ex.o"
+"homework04_1\stm32f1xx_hal_gpio.o"
+"homework04_1\stm32f1xx_hal_dma.o"
+"homework04_1\stm32f1xx_hal_cortex.o"
+"homework04_1\stm32f1xx_hal_pwr.o"
+"homework04_1\stm32f1xx_hal_flash.o"
+"homework04_1\stm32f1xx_hal_flash_ex.o"
+"homework04_1\stm32f1xx_hal_exti.o"
+"homework04_1\stm32f1xx_hal_uart.o"
+"homework04_1\system_stm32f1xx.o"
+--strict --scatter "homework04_1\homework04_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "homework04_1.map" -o homework04_1\homework04_1.axf
